@@ -52,6 +52,19 @@ Now you can run any app/command, if you prefix it with "<code>flatpak-spawn --ho
     <display_length side="longest" compare="ge">1200</display_length>
   </recommends>
   <releases>
+    <release version="14.14" date="2026-12-15">
+      <description>
+        <ul>
+          <li>Detect accidental use of Windows compatibility mode</li>
+          <li>Support installation using Ghostty and Velocitty terminals (Linux)</li>
+          <li>Support key exchange with older SSH servers</li>
+          <li>Improved I/O buffer size calculation (Linux)</li>
+          <li>Fixed application icon quality (Windows)</li>
+          <li>Double file copy buffer based on st_blksize (Linux)</li>
+          <li>Fixed config reverting to previous state after rename</li>
+        </ul>
+      </description>
+    </release>
     <release version="14.13" date="2026-10-26">
       <description>
         <ul>
